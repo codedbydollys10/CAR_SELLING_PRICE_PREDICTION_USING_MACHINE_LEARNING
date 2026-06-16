@@ -415,6 +415,12 @@ Potential improvements include:
 * Integration with Live Marketplace Data
 
 ---
+## 🎥 YouTube Video Explanation
+
+I also created a detailed YouTube video explaining the complete development process of this project.
+
+📺 Watch here:
+https://youtu.be/VobrpVYBNCE?si=lQlxnvnczvpGHlZe
 
 ## 👩‍💻 Author
 
